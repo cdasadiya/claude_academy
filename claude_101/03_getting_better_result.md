@@ -34,3 +34,19 @@ Compare Claude's outputs to your examples.
 Refine your prompts, add examples, or decide where human review is essential.
 
 Data analysis example: Rio, a program director, tests Claude on last quarter's data, where he already knows the right answers. He refines his prompts where Claude misses something, such as program type, and notes what to delegate and what to review himself. Validation builds confidence, but you remain accountable for the results.
+
+
+Renaming the Details of the Apps name from Dayleaf to Chay To Do 
+
+GitHub Here is the repo to prepare final commits all the latest changes after validation and performing testing on the same and generate the final PR for the review and share here
+
+
+Here is the final repo for the ref.
+
+https://github.com/cdasadiya/chay-planner
+
+
+
+
+
+
